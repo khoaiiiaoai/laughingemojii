@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { background-color: rgb(18, 18, 18); }
+        #error { color: red; font-family: 'Times New Roman', Times, serif }
+    </style>
+</head>
+<body>
+    <div>
+        <h1 class="heading">hello word</h1>
+        <form id="form1" onsubmit="verifyPassword(); return false;">
+            <p class="p0">The anwser is hidden like a darkness under the lamp</p><p style="color:rgb(18, 18, 18) ;">you tought</p>
+
+            <!-- passkey -->
+            <input
+                type="text"
+                id="pswd"
+                placeholder="ENTER PASSKEY"
+                style="
+                    background-color: rgb(62, 62, 62);
+                    color: black;
+                    font-family: 'Times New Roman', Times, serif;
+                    font-size: 20px;
+                "
+            >
+            
+         <!-- green verify button -->
+            <input
+                type="button"
+                value="ENTER"
+                id="verf"
+                style="background-color: rgb(80, 91, 81);
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-size: 17px;"
+                onclick="verifyPassword1()"
+            >
+            <p id="error"></p>
+        </form>
+    </div>
+<script>
+    const PASSKEY = "3301";
+
+    function verifyPassword() {
+        const input = document.getElementById("pswd").value.trim();
+        const error = document.getElementById("error");
+
+        if (input === PASSKEY) {
+            error.style.color = "limegreen";
+            error.textContent = "Access granted.";
+            window.location.replace("7365636f6e64.html")
+        } else {
+            error.style.color = "red";
+            error.textContent = "Wrong passkey.";
+        }
+    }
+
+    // the button calls this name, so it just forwards
+    function verifyPassword1() {
+        verifyPassword();
+    }
+</script>
+</body>
+</html>
+    </form> <!-- Try to highlight the password -->
+    </div>
+
+
+    <P style="color: rgb(18, 18, 18);">3301</P>
+</body>
+</html>
